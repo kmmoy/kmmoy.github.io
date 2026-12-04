@@ -1,10 +1,10 @@
 // sound files (replace with your own .aif or .wav)
-"/Users/kalmoyet/Desktop/Klork Final/SNARE1.wav" => string filename1;
-"/Users/kalmoyet/Desktop/Klork Final/inferno_kick.wav" => string filename2;
-"/Users/kalmoyet/Desktop/Klork Final/SNARE3.wav" => string filename3;
-"/Users/kalmoyet/Desktop/Klork Final/Metal tom 3.wav" => string filename4;
-"/Users/kalmoyet/Desktop/Klork Final/black-metal-crash.wav" => string filename5;
-"/Users/kalmoyet/Desktop/Klork Final/Fate_kick.wav" => string filename6;
+"your file here" => string filename1;
+"your file here" => string filename2;
+"your file here" => string filename3;
+"your file here" => string filename4;
+"your file here" => string filename5;
+"your file here" => string filename6;
 
 // the patch 
 SndBuf buf1 => dac;
